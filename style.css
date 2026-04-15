@@ -1,0 +1,561 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: linear-gradient(90deg, black, rgb(36, 36, 36));
+}
+
+.topline {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-image: linear-gradient(90deg, black, rgb(29, 29, 29));
+  padding: 0 20px 0 20px;
+}
+
+.topline ul {
+  display: flex;
+  width: 30%;
+  min-width: 400px;
+  justify-content: center;
+}
+
+.topline li {
+  margin: 10px;
+  color: white;
+  font-size: 1.3rem;
+  list-style: none;
+  cursor: pointer;
+}
+
+.topline li:hover {
+  transform: scale(110%);
+  color: rgb(105, 105, 105);
+}
+
+.topline .fa-bars {
+  display: none;
+  font-size: 2.1rem;
+  color: white;
+}
+
+@media (max-width: 500px) {
+  .topline ul {
+    display: none;
+  }
+
+  .topline .fa-bars {
+    display: flex;
+  }
+}
+
+.topline img {
+  width: 150px;
+}
+
+.landingPage {
+  width: 100%;
+  min-height: 730px;
+  display: flex;
+  flex-wrap: wrap;
+  background-image: linear-gradient(
+    90deg,
+    rgb(139, 139, 139),
+    rgb(177, 176, 176)
+  );
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 20px;
+  z-index: 5;
+  margin-top: -20px;
+}
+
+.inicio {
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+.inicio h1 {
+  font-size: 6.5rem;
+  font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  background: linear-gradient(180deg, #474747 0%, #020202 40%, #444444 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.inicio p {
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  padding: 10px 0 10px 0;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.inicio button {
+  width: 50%;
+  min-width: 300px;
+  padding: 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-top: 50px;
+  background-color: black;
+  border: 1px solid #ffffff;
+  border-radius: 2px;
+  cursor: pointer;
+  overflow: hidden;
+  box-shadow: 0 0 0 rgba(255, 255, 255, 0.6);
+  animation: pulseBW 2.2s infinite;
+  transition: all 0.35s ease;
+  text-decoration: none;
+  color: white;
+}
+
+.inicio button:hover {
+  box-shadow: 0 12px 30px rgba(255, 255, 255, 0.25);
+  transform: scale(110%);
+}
+
+@keyframes pulseBW {
+  0% {
+    box-shadow: 0 0 0 0 rgba(7, 7, 7, 0.6);
+  }
+
+  70% {
+    box-shadow: 0 0 0 16px rgba(255, 255, 255, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+  }
+}
+
+.imgs-desing {
+  overflow: hidden;
+}
+
+.imgs-desing {
+  position: relative;
+  overflow: hidden;
+}
+
+.imgs-desing img {
+  width: 700px;
+  object-fit: cover;
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+
+@media (max-width: 600px) {
+  .landingPage {
+    min-height: 800px;
+    padding: 20px 0 20px 0;
+  }
+
+  .inicio {
+    display: flex;
+    padding: 25px;
+
+    .btndiv {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+    }
+  }
+
+  .inicio h1 {
+    font-size: 4rem;
+  }
+
+  .imgs-desing img {
+    width: 450px;
+  }
+}
+
+.sobreNos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  background-image: linear-gradient(90deg, black, rgb(36, 36, 36));
+  color: white;
+}
+
+.nos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sobre {
+  width: 40%;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  margin-top: 50px;
+}
+
+.sobre h2 {
+  font-size: 2rem;
+  padding: 20px;
+  color: rgb(128, 127, 127);
+}
+
+.sobre p {
+  font-size: 2rem;
+  padding: 20px;
+  font-weight: 200;
+  letter-spacing: -0.5px;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.sobre span {
+  font-size: 2.2rem;
+  padding: 20px;
+  color: rgb(83, 83, 83);
+}
+
+.logoNos {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.fotoJota {
+  width: 90%;
+  max-width: 500px;
+  margin-top: 40px;
+  border-radius: 10px;
+}
+
+.logo2 {
+  width: 150px;
+}
+.sobreEmpresa {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-items: center;
+  background-image: linear-gradient(90deg, rgb(51, 51, 51), rgb(112, 112, 112));
+  color: white;
+  padding: 40px 0 40px 0;
+  border-radius: 20px;
+}
+
+.solucoes {
+  width: 40%;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  margin-top: 50px;
+}
+.sobreEmpresa img {
+  width: 90%;
+  max-width: 500px;
+  border-radius: 10px;
+}
+
+.solucoes h2 {
+  font-size: 2.3rem;
+  padding: 20px;
+  letter-spacing: -0.5px;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.solucoes h3 {
+  font-size: 1.9rem;
+  padding: 10px 0 10px 0;
+  letter-spacing: -0.5px;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  color: rgba(220, 220, 220, 0.781);
+}
+.solucoes ul {
+  width: 100%;
+  padding: 10px 0 10px 50px;
+  margin-bottom: 20px;
+}
+.solucoes li {
+  font-size: 1.7rem;
+  margin-top: 5px;
+  width: max-content;
+  padding: 7px;
+}
+.solucoes li:hover {
+  background-color: rgb(26, 25, 25);
+  border-radius: 10px;
+  cursor: pointer;
+}
+.formatos {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  background-image: linear-gradient(90deg, rgb(0, 0, 0), rgb(58, 57, 57));
+  color: white;
+  padding: 45px;
+}
+.textoSobre {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 70px;
+}
+.formatos h2 {
+  width: 90%;
+  font-size: 2.3rem;
+  letter-spacing: -0.5px;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  margin-bottom: 25px;
+}
+.formatos h3 {
+  width: 90%;
+  font-size: 1.9rem;
+  padding: 10px 0 10px 0;
+  letter-spacing: -0.5px;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  color: rgba(220, 220, 220, 0.781);
+}
+.formatos p {
+  width: 90%;
+  font-size: 1.7rem;
+  font-weight: 500;
+  margin-top: 5px;
+  padding: 20px;
+  margin: 10px;
+}
+
+.projectNav {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  background-image: linear-gradient(
+    90deg,
+    rgb(139, 139, 139),
+    rgb(177, 176, 176)
+  );
+  border-radius: 20px 20px 0  0;
+}
+.projects {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.textProjects {
+  width: 90%;
+  flex-wrap: wrap;
+  font-size: 2rem;
+  letter-spacing: -0.5px;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  margin-bottom: 25px;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.textProjects h2 {
+  padding: 40px 0 0 40px;
+}
+.imgBox {
+  width: 450px;
+  height: 300px;
+  margin: 10px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.imgBox img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.imgBox:hover img {
+  transform: scale(1.1);
+  filter: brightness(50%);
+}
+.projectsBar1 {
+  display: flex;
+  flex-direction: column;
+}
+.projectBar2 {
+  display: flex;
+  flex-direction: column;
+}
+.projectCenter {
+  display: flex;
+  align-items: center;
+}
+.btnContato {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 50px;
+}
+.btnContato h3 {
+  width: 90%;
+  font-size: 1.9rem;
+  letter-spacing: -0.5px;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  margin-bottom: 25px;
+  text-align: center;
+}
+.btnContato button {
+  min-width: 350px;
+  padding: 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background-color: black;
+  border: 1px solid #ffffff;
+  border-radius: 2px;
+  cursor: pointer;
+  overflow: hidden;
+  box-shadow: 0 0 0 rgba(255, 255, 255, 0.6);
+  animation: pulseBW 2.2s infinite;
+  transition: all 0.35s ease;
+  text-decoration: none;
+  color: white;
+}
+.cards {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+   background-image: linear-gradient(
+    90deg,
+    rgb(139, 139, 139),
+    rgb(177, 176, 176)
+  );
+}
+.cards img{
+  width: 90%;
+  max-width: 500px;
+border-radius: 20px;
+margin: 20px;
+  
+}
+.cta{
+  display: flex;
+  flex-direction: column;
+   background-image: linear-gradient(
+    90deg,
+    rgb(46, 45, 45),
+    rgb(151, 151, 151)
+  );
+}
+.topoCta{
+display: flex;
+align-items: center;
+justify-content: space-around;
+}
+.topoCta h3{
+  border-radius: 40px;
+  padding: 15px;
+  border: 2px solid;
+  color: white;
+}
+.ctaInfo{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+.ctaInfo img{
+  width: 90%;
+  max-width: 600px;
+  border-radius: 10px;
+}
+.ctaInfo h2{
+  width: 90%;
+  max-width: 450px;
+ padding: 80px 30px 80px 30px;
+ color: white;
+  font-size: 3rem;
+  letter-spacing: -0.5px;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  margin-bottom: 25px;
+  background-color: #474747;
+  border-radius: 20px;
+}
+@media (max-width: 600px) {
+  .sobre {
+    width: 100%;
+  }
+  .solucoes {
+    width: 100%;
+  }
+  .sobreEmpresa img {
+    width: 90%;
+  }
+  .sobre p {
+    font-size: 1.7rem;
+  }
+
+  .sobre span {
+    font-size: 1.9rem;
+  }
+  .formatos {
+    padding: 10px;
+  }
+  .formatos p {
+    background-color: rgba(255, 255, 255, 0.096);
+    color: white;
+    border-radius: 10px;
+    box-shadow: 1px 1px 2px rgb(255, 253, 253);
+  }
+  .textProjects img {
+    display: none;
+  }
+}
